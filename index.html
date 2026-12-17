@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>525 Specialty Coffee</title>
+<meta name="description" content="525 Five Two Five Specialty Coffee – Iraq. Digital menu in Arabic and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><img src="images/logo.png" alt=""></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="nav__logo" aria-label="525 Specialty Coffee"><img src="images/logo.png" alt="525 Five Two Five Specialty Coffee"></a>
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#home" data-i18n="nav_home">Home</a>
+    <a href="#menu" data-i18n="nav_menu">Menu</a>
+    <a href="#about" data-i18n="nav_about">About Us</a>
+    <a href="#specialties" data-i18n="nav_spec">Our Specialties</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="nav__tools">
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero__inner">
+    <img class="hero__logo" src="images/logo.png" alt="525 Five Two Five Specialty Coffee">
+    <h1 data-i18n="hero_title">More Than Coffee, It's an Experience.</h1>
+    <p data-i18n="hero_text">Specialty coffee, matcha and cold drinks, prepared with care and served with calm. Welcome to 525.</p>
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="#menu" data-i18n="hero_menu">Explore Our Menu</a>
+      <a class="btn btn--line" href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg><span data-i18n="hero_ig">Instagram</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i18n="menu_title">Our Menu</h2><p data-i18n="menu_sub">All prices are in Iraqi dinars (IQD). M = Medium, L = Large.</p></div>
+    <div class="chips reveal" id="chips" role="tablist" aria-label="Menu categories"></div>
+    <div id="menuGrid"></div>
+    <div class="addons reveal" id="addons"></div>
+  </div>
+</section>
+
+<section class="section section--mist" id="about">
+  <div class="wrap about">
+    <div class="about__text reveal">
+      <h2 data-i18n="about_title">About Us</h2>
+      <p data-i18n="about_p1">525 is a specialty coffee shop built around one idea: a good cup deserves attention at every step, from the beans to the first sip.</p>
+      <p data-i18n="about_p2">We pour single origin coffee, whisk matcha, blend fruit and shake mojitos with the same care, so every drink feels considered and never rushed.</p>
+      <p data-i18n="about_p3">Come for the coffee, stay for the quiet moment that comes with it.</p>
+    </div>
+    <div class="about__img reveal"><img src="images/coffee.jpg" alt="Specialty coffee at 525" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section" id="specialties">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i18n="spec_title">Our Specialties</h2></div>
+    <div class="spec">
+      <article class="spec__card reveal"><img src="images/coffee.jpg" alt="" loading="lazy"><div><h3 data-i18n="spec1_t">Specialty Coffee</h3><p data-i18n="spec1_d">Single origin beans brewed as V60, Chemex or 24-hour cold brew.</p></div></article>
+      <article class="spec__card reveal"><img src="images/matcha.jpg" alt="" loading="lazy"><div><h3 data-i18n="spec2_t">Matcha</h3><p data-i18n="spec2_d">Hot or iced, plain, strawberry or lemon.</p></div></article>
+      <article class="spec__card reveal"><img src="images/drinks.jpg" alt="" loading="lazy"><div><h3 data-i18n="spec3_t">Signature Cold Drinks</h3><p data-i18n="spec3_d">Iced tiramisu, pistachio, salted caramel and more.</p></div></article>
+      <article class="spec__card reveal"><img src="images/frappe.jpg" alt="" loading="lazy"><div><h3 data-i18n="spec4_t">Frappuccino</h3><p data-i18n="spec4_d">Mocha, caramel, pistachio and salted caramel, blended cold.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--mist" id="instagram">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i18n="ig_title">On Instagram</h2><p data-i18n="ig_sub">@525.coffee.iraq</p></div>
+    <div class="gallery reveal">
+      <a href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener" class="g1"><img src="images/gallery1.jpg" alt="525 on Instagram" loading="lazy"></a>
+      <a href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener"><img src="images/gallery2.jpg" alt="525 on Instagram" loading="lazy"></a>
+      <a href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener"><img src="images/gallery3.jpg" alt="525 on Instagram" loading="lazy"></a>
+      <a href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener"><img src="images/gallery4.jpg" alt="525 on Instagram" loading="lazy"></a>
+      <a href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener"><img src="images/gallery5.jpg" alt="525 on Instagram" loading="lazy"></a>
+      <a href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener" class="g6"><img src="images/gallery6.jpg" alt="525 on Instagram" loading="lazy"></a>
+    </div>
+    <p class="center"><a class="btn btn--solid" href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener" data-i18n="ig_follow">Follow Us</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="wrap footer__in">
+    <div class="wifi" id="wifi">
+      <h3 data-i18n="wifi_title">Wi-Fi</h3>
+      <div class="wifi__row"><span data-i18n="wifi_name">Network name</span><bdi class="wifi__val" dir="ltr">525 Specialty</bdi><button type="button" class="wifi__copy" data-copy="525 Specialty" data-i18n="copy_btn">Copy</button></div>
+      <div class="wifi__row"><span data-i18n="wifi_pass">Password</span><bdi class="wifi__val" dir="ltr">000000</bdi><button type="button" class="wifi__copy" data-copy="000000" data-i18n="copy_btn">Copy</button></div>
+    </div>
+    <img src="images/logo.png" alt="525 Five Two Five Specialty Coffee" class="footer__logo">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#menu" data-i18n="nav_menu">Menu</a>
+      <a href="#about" data-i18n="nav_about">About Us</a>
+      <a href="#specialties" data-i18n="nav_spec">Our Specialties</a>
+    </nav>
+    <a class="footer__ig" href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>@525.coffee.iraq</a>
+    <p class="footer__copy" id="copy"></p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>
